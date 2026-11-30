@@ -132,3 +132,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   .grid4{grid-template-columns:1fr}.stats .wrap{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}
   form{padding:22px}
 }
+
+/* simulador y extras */
+.simu{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.simu-in{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.simu-l{display:grid;gap:6px;margin-top:16px;font-size:13px;color:var(--mut);max-width:420px}
+.simu-l input,.simu-l select{background:var(--bg2);border:1px solid var(--line);color:var(--ivory);border-radius:12px;padding:13px 14px;font:inherit;font-size:16px}
+.simu-l input:focus,.simu-l select:focus{outline:1px solid var(--gold)}
+#sQuiero{margin-top:26px}
+.simu-phone{animation:none}
+.screen .heroimg{transition:background .4s}
+.grid4b{grid-template-columns:repeat(4,1fr)}
+#sectores .ico{font-size:24px}
+.mbar{display:none}
+@media(max-width:900px){.simu-in{grid-template-columns:1fr;gap:40px}.grid4b{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid4b{grid-template-columns:1fr}
+  .mbar{display:block;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;background:#25D366;color:#fff;text-align:center;font:600 16px var(--sans);padding:15px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .float{display:none}
+  footer{padding-bottom:90px}}
